@@ -73,6 +73,7 @@ app.get("/about", (req, res) => {
     res.render("AboutMe/about", {
         path: "/about",
         skills: metaData.Skill,
+        about: metaData.about,
     });
 });
 
