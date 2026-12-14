@@ -1,34 +1,34 @@
 {
     "HomePageProjects": [
         {
-            "title": "Auto-Ship",
-            "description": "Hosting Platform",
+            "title": "AutoShip",
+            "description": "Event-Driven Deployment Platform",
             "image": "./images/autoship.png",
             "url": "https://github.com/Ari10yA/Mini-Vercel.git"
         },
         {
             "title": "Building Blocks Game",
-            "description": "Powered by Threejs",
+            "description": "Powered by Three.js",
             "image": "./images/bbgame.png",
             "url": "https://ari10ya.github.io/Building-Block-Game.github.io/"
         },
         {
             "title": "Dell Technologies Page",
-            "description": "Production Web Application",
+            "description": "Enterprise Micro-Frontend",
             "image": "./images/dellpage.png",
             "url": "https://www.dell.com/en-us/shop/accessories"
         }
     ],
     "ProjectsData": [
         {
-            "title": "Auto-Ship",
-            "description": "A platform that lets users deploy React and Vite applications directly from GitHub, with automated builds and real-time deployment logs.",
+            "title": "AutoShip",
+            "description": "An automated deployment platform that builds and hosts React/Vite apps from GitHub repositories in isolated Docker containers, featuring Kafka-queued jobs, real-time WebSocket build log streaming, MinIO S3-compatible storage, and a subdomain reverse proxy with SPA fallbacks.",
             "image": "/screens/autoship.png",
             "url": "https://github.com/Ari10yA/Mini-Vercel.git"
         },
         {
             "title": "Building Block Game",
-            "description": "Simple game developed with Three.Js inspired by the original game",
+            "description": "A 3D stacking arcade game developed with Three.js, featuring smooth animations and progressive difficulty.",
             "image": "/screens/blockgame.png",
             "url": "https://ari10ya.github.io/Building-Block-Game.github.io/"
         },
@@ -40,42 +40,44 @@
         },
         {
             "title": "O-Shop",
-            "description": "This is a multiseller E-Commerce Website with customer interface and differenct admin interface available for businesses. Built using the MEN stack (MongoDB, Express.js, Node.js) with EJS for server-side rendering ejs ",
+            "description": "A multi-seller E-Commerce platform with separate customer and business admin interfaces, built using the MEN stack (MongoDB, Express.js, Node.js) with EJS server-side rendering.",
             "image": "/screens/o-shop.png",
             "url": "https://o-shop-5kmm.onrender.com"
         },
         {
             "title": "Movie-Nation",
-            "description": "This is a website to look through different movies and web-series to see their details and trailer and also you can book tickets.",
+            "description": "A movie and web-series discovery platform featuring detailed media info, trailers, and an interactive ticket booking flow.",
             "image": "/screens/Movie-Nation.png",
             "url": "https://react-movie-671x.onrender.com"
         },
         {
-            "title": "Youtube Downloader",
-            "description": "Web-Application to download youtube videos and and audio files with the help of yt video link",
+            "title": "YouTube Downloader",
+            "description": "A web application for downloading YouTube videos and audio files directly via video links.",
             "image": "/screens/yt_downloader.png",
             "url": "https://yt-downloader-co7a.onrender.com"
         },
         {
             "title": "Fun Typing Game",
-            "description": "You can get strong in typing speed",
+            "description": "An interactive typing speed and accuracy trainer built to help users improve their WPM.",
             "image": "/screens/typing_game.png",
             "url": "https://typing-game-umd2.onrender.com"
         }
     ],
     "Experiences": [
         {
-            "company": "Align Techne (Dell Technologies)",
+            "company": "Dell Technologies (via Align Techne)",
             "logo": "/images/dell-technologies.jpg",
-            "role": "Frontend Developer",
+            "role": "Software Engineer (Contract)",
             "startDate": "Jun 2024",
             "endDate": "Jul 2026",
             "current": false,
             "description": [
-                "Developed a Python-based YOLO object detection model to detect and locate PC products within production images.",
-                "Designed and developed a web-based admin tool for defining object coordinates and placing interactive hotspots over detected products in production images.",
-                "Developed and enhanced a Micro Frontend using ASP.NET, TypeScript, JavaScript, and SCSS, implementing a scalable multi-theme architecture for Dell and Alienware experiences while improving WCAG accessibility and contributing to a 20% increase in bundle sales.",
-                "Redesigned and developed a React-based rule configuration platform for managing hardware sales rules, simplifying complex configuration workflows for enterprise sales teams."
+                "Built the micro-frontend enabling customers to purchase PC accessory bundles on Dell.com Accessories (1.2M monthly visits) and Alienware (442K monthly visits) pages, driving +21.5% purchase conversion and +34.5% add-to-cart rate.",
+                "Eliminated ~450ms server API calls on filter changes by shifting to client-side rendering via an event contract, maintaining Lighthouse 95+ scores across all categories (LCP ~1.4s, CLS 0).",
+                "Designed an SSR-driven multi-theme architecture with conditional Gulp builds to extend the codebase to Alienware without forking, and added an in-page product drawer to eliminate page redirects.",
+                "Re-architected the ASP.NET filter data flow during a large-scale platform restructuring by integrating a dedicated filter service and upgrading legacy NuGet packages.",
+                "Built a React-based Search Rules Platform to manage ~30K regional ranking rules with debounced duplicate checks, previews, scheduling, and SSO-backed audit trails—backed by a PostgreSQL schema using B-tree and GIN trigram indexes that cut lookup latency by up to 57%.",
+                "Built an internal content authoring tool and a canvas-based Product Visualizer for interactive laptop bundle building, increasing hotspot click-through rates by 50% in A/B testing."
             ]
         },
         {
@@ -86,9 +88,9 @@
             "endDate": "Jun 2024",
             "current": false,
             "description": [
-                "Collaborated with the MTN Uganda team on dynamic service activation and provisioning, developing solutions to automate and streamline provisioning workflows.",
-                "Developed Shell scripts to automate multi-step provisioning workflows, eliminating repetitive manual command execution and reducing manual effort by 16%.",
-                "Containerized internal web portals and provisioning applications using Docker and Kubernetes, streamlining deployment and scalability."
+                "Performed root cause analysis (RCA) for 30+ production incidents across Java-based REST provisioning services handling 1M+ daily transactions using Linux log analysis and distributed tracing.",
+                "Developed Python and Bash CLI tools for log parsing and rate-limited API replays, reducing incident recovery time from 45 minutes to under 10 minutes.",
+                "Configured 15+ ELK/Splunk queries and TLS-expiry checks across 20+ endpoints while managing containerized troubleshooting environments with Docker, Kubernetes, and AWS."
             ]
         },
         {
@@ -99,40 +101,80 @@
             "endDate": "Jul 2023",
             "current": false,
             "description": [
-                "Designed and developed REST APIs using Node.js for product catalog and inventory management within a microservice-based architecture.",
-                "Implemented Redis caching for frequently accessed product data, improving backend performance and reducing redundant database queries.",
-                "Built reusable React.js components for product discovery, catalog management, and inventory-related workflows."
+                "Built a concurrency-safe PostgreSQL inventory system for 100+ products/variants and 5,000 admin accounts using atomic conditional updates, row-level locking, and an append-only transaction ledger.",
+                "Optimized search and history queries with composite indexes, cursor pagination, and Redis caching for initial product fetches and repeated search lookups.",
+                "Developed a customer-facing Next.js application with reusable React components and SSR to improve initial load performance and SEO."
             ]
         }
     ],
     "Skill": [
         {
             "title": "Languages",
-            "skills": ["C++", "JavaScript", "TypeScript", "Python"]
+            "skills": [
+                "JavaScript (ES6+)",
+                "TypeScript",
+                "C#",
+                "C++",
+                "Python",
+                "SQL",
+                "Bash"
+            ]
         },
         {
             "title": "Frontend",
-            "skills": ["React", "Next.js", "SCSS", "Figma"]
+            "skills": [
+                "React",
+                "Next.js",
+                "Redux",
+                "Redux-Saga",
+                "Context API",
+                "SSR",
+                "SCSS",
+                "Webpack",
+                "Gulp",
+                "Jest",
+                "WCAG Accessibility",
+                "Lighthouse"
+            ]
         },
         {
             "title": "Backend",
             "skills": [
+                "ASP.NET",
                 "Node.js",
                 "Express",
-                "ASP.NET",
                 "REST APIs",
-                "Microservices",
-                "PostgreSQL",
-                "Cassandra",
-                "MongoDB",
-                "Redis",
-                "Message Queues",
-                "WebSockets"
+                "Kafka",
+                "WebSockets",
+                "Event-Driven Design"
             ]
         },
         {
-            "title": "DevOps",
-            "skills": ["Docker", "Kubernetes", "AWS", "Git", "Linux"]
+            "title": "Databases, Cloud & DevOps",
+            "skills": [
+                "PostgreSQL",
+                "Cassandra",
+                "Redis",
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "Git",
+                "Linux",
+                "ELK",
+                "Splunk"
+            ]
+        },
+        {
+            "title": "AI / LLM",
+            "skills": [
+                "LLM APIs",
+                "Prompt Engineering",
+                "RAG",
+                "Embeddings",
+                "Vector Search",
+                "Function Calling",
+                "LangChain"
+            ]
         }
     ]
 }
