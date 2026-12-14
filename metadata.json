@@ -1,4 +1,9 @@
 {
+    "about": {
+        "heading": "Hi, I'm Aritya",
+        "subtitle": "Software Engineer building reliable, user-focused applications",
+        "description": "I build full-stack products and scalable systems, from responsive interfaces to backend services. My experience spans React, .NET, Node.js, and cloud-native technologies."
+    },
     "HomePageProjects": [
         {
             "title": "AutoShip",
@@ -73,11 +78,13 @@
             "current": false,
             "description": [
                 "Built the micro-frontend enabling customers to purchase PC accessory bundles on Dell.com Accessories (1.2M monthly visits) and Alienware (442K monthly visits) pages, driving +21.5% purchase conversion and +34.5% add-to-cart rate.",
-                "Eliminated ~450ms server API calls on filter changes by shifting to client-side rendering via an event contract, maintaining Lighthouse 95+ scores across all categories (LCP ~1.4s, CLS 0).",
-                "Designed an SSR-driven multi-theme architecture with conditional Gulp builds to extend the codebase to Alienware without forking, and added an in-page product drawer to eliminate page redirects.",
-                "Re-architected the ASP.NET filter data flow during a large-scale platform restructuring by integrating a dedicated filter service and upgrading legacy NuGet packages.",
-                "Built a React-based Search Rules Platform to manage ~30K regional ranking rules with debounced duplicate checks, previews, scheduling, and SSO-backed audit trails—backed by a PostgreSQL schema using B-tree and GIN trigram indexes that cut lookup latency by up to 57%.",
-                "Built an internal content authoring tool and a canvas-based Product Visualizer for interactive laptop bundle building, increasing hotspot click-through rates by 50% in A/B testing."
+                "Eliminated ~450ms server API calls on every filter change by moving filtering to client-side rendering through an event contract with the product-card team; maintained Lighthouse 95+ across all categories, with LCP ~1.4s and CLS 0.",
+                "Designed an SSR-driven multi-theme architecture with conditional Gulp builds to extend the codebase to Alienware without forking.",
+                "Added an in-page product drawer integrated with the product-details service, eliminating page redirects and keeping customers in the bundle-building flow.",
+                "Re-architected the ASP.NET filter data flow during a large-scale platform restructuring, rebuilding core data flow on new services, replacing custom filters with a dedicated filter service, and upgrading outdated NuGet packages to enable a successful launch.",
+                "Built a React-based Search Rules Platform for teams to manage ~30K regional ranking rules, with debounced duplicate-name checks, previews, scheduling, and SSO-backed audit trails, replacing a ticket-based manual process.",
+                "Designed the platform's PostgreSQL schema with a unique B-tree index for duplicate-name checks and a GIN trigram index for substring search, reducing exact-name lookup latency by 57% and substring search latency by 43%.",
+                "Built a content authoring platform for product placements and hotspots, plus a canvas-based Product Visualizer for interactive laptop bundle building; hotspots received 50% more clicks than standard product listings in an A/B test."
             ]
         },
         {
@@ -88,9 +95,9 @@
             "endDate": "Jun 2024",
             "current": false,
             "description": [
-                "Performed root cause analysis (RCA) for 30+ production incidents across Java-based REST provisioning services handling 1M+ daily transactions using Linux log analysis and distributed tracing.",
-                "Developed Python and Bash CLI tools for log parsing and rate-limited API replays, reducing incident recovery time from 45 minutes to under 10 minutes.",
-                "Configured 15+ ELK/Splunk queries and TLS-expiry checks across 20+ endpoints while managing containerized troubleshooting environments with Docker, Kubernetes, and AWS."
+                "Performed root cause analysis for 30+ production incidents across Java-based REST provisioning services handling 1M+ daily transactions using Linux log analysis and distributed tracing; documented findings and worked with L3 engineers on fixes.",
+                "Developed Python and Bash CLI tools for log parsing and rate-limited API replays, reducing incident recovery time from 45 minutes to under 10 minutes; used Docker-based environments for troubleshooting.",
+                "Added 15+ ELK/Splunk queries and TLS-expiry checks across 20+ endpoints while working with AWS infrastructure and Kubernetes-based service deployments."
             ]
         },
         {
@@ -101,9 +108,10 @@
             "endDate": "Jul 2023",
             "current": false,
             "description": [
-                "Built a concurrency-safe PostgreSQL inventory system for 100+ products/variants and 5,000 admin accounts using atomic conditional updates, row-level locking, and an append-only transaction ledger.",
-                "Optimized search and history queries with composite indexes, cursor pagination, and Redis caching for initial product fetches and repeated search lookups.",
-                "Developed a customer-facing Next.js application with reusable React components and SSR to improve initial load performance and SEO."
+                "Built a concurrency-safe PostgreSQL inventory system for 100+ products/variants, sized for 5,000 admin accounts, using atomic conditional updates and row-level locking to prevent lost updates.",
+                "Designed an append-only ledger committed in the same transaction as each balance change; used query-plan-driven composite indexes and cursor pagination to keep search and history fast.",
+                "Cached initial product fetches and repeated product searches in Redis, reducing redundant PostgreSQL reads and speeding up repeat lookups.",
+                "Built a customer-facing Next.js application with reusable React components and REST API integration; leveraged SSR to reduce initial load time and improve SEO."
             ]
         }
     ],
@@ -133,6 +141,7 @@
                 "Webpack",
                 "Gulp",
                 "Jest",
+                "Responsive Design",
                 "WCAG Accessibility",
                 "Lighthouse"
             ]

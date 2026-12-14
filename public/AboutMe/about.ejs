@@ -42,15 +42,9 @@
         <section class="mb-hero-section">
           <div class="mb-hero-details">
             <div class="mb-hero-head">
-              <h1 class="mb-hero-header">about.</h1>
-              <span class="mb-hero-header2"
-                >I'm a Software Engineer and a Designer from West Bengal,
-                India.</span
-              >
-              <span class="mb-hero-description"
-                >Myself Aritya Khamrui, with 2+ years of experience specializing in <strong>JavaScript, C++</strong>. Proven track record in building <strong>scalable microservices</strong>,
-developing and optimizing <strong>web applications</strong>, and implementing containerized DevOps workflows.</span
-              >
+              <h1 class="mb-hero-header"><%= metadata.about.heading %></h1>
+              <span class="mb-hero-header2"><%= metadata.about.subtitle %></span>
+              <span class="mb-hero-description"><%- metadata.about.description %></span>
             </div>
 
             <div class="mb-hero-imgcontainer">
