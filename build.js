@@ -50,6 +50,7 @@ const pages = [
         locals: {
             path: "/about",
             skills: metadata.Skill,
+            about: metadata.About,
         },
     },
     {
